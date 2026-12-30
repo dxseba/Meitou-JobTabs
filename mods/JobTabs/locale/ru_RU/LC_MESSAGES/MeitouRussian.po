@@ -1,0 +1,25 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Next job tab for selected characters"
+msgstr "Следующая вкладка вакансии для выбранных персонажей"
+
+msgid "Tabs"
+msgstr "Вкладки"
+
+msgid "How many job tabs each character has (restart to change; the default is the original's JobTabs.cfg tabCount)."
+msgstr "Сколько закладок заданий у каждого персонажа (перезагрузить, чтобы изменить; по умолчанию оригинал) JobTabs.cfg счетчик вкладок."
+
+msgid "Active tab style"
+msgstr "Стиль активной вкладки"
+
+msgid "The original's activeStyle: Frame (the active tab's button lit) or Dot (tick buttons, the active one "
+msgstr "Активный стиль оригинала: Frame (кнопка активной вкладки зажжена) или Dot (кнопы тика, активная) "
+
+msgid "ticked). The default is JobTabs.cfg's."
+msgstr "тиканье. Дефолт является JobTabs.cfgs."
+
+msgid "Empty: hold Shift while giving an order to add jobs"
+msgstr "Пустота: удерживайте сдвиг, давая приказ добавить рабочие места"

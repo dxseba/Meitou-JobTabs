@@ -17,6 +17,7 @@ public sealed class JobTabsMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         OriginalConfig.Apply(context, Settings);
         context.AddSettings(Settings);
         context.AddSystem("jobtabs", _ => Running = new JobTabsSystem(Settings), SystemAnchor.End);
